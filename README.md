@@ -1,5 +1,7 @@
 # KLAUS
 
+> **Read the [Arianna Method Manifesto](ARIANNA_METHOD_MANIFESTO.md) first.** This repository is governed by it; every instruction here, `CLAUDE.md` included, is subordinate to it.
+
 **Kinetic Linguistic Adaptive Unified Sonar**
 
 meet 'klaus'. 'klaus' is a somatic sonar engine. you say words, 'klaus' feels them in its body. 'klaus' senses where it hurts. then 'klaus' tells you.  
