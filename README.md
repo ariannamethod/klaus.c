@@ -249,8 +249,6 @@ I once sat on a hot stove. my ass knew before my brain did. by the time the neoc
 
 ### the full Dario equation
 
-named after Dario Amodei, who told the Pentagon to go fuck itself.
-
 ```
 p(x|Phi,C,V) = softmax(
     (B + alpha_mod*alpha*H + beta_mod*beta*F + gamma_mod*gamma*A + delta*V + zeta*G + T)
